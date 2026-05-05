@@ -188,7 +188,7 @@ swaks --to test@gmail.com \
 
 <table>
   <tr>
-    <td><img width="500" alt="Document editor" src="https://github.com/user-attachments/assets/52c401b8-5be7-4010-a452-1ddb25694ea4" /></td>
+    <td><img width="700" alt="Document editor" src="https://github.com/user-attachments/assets/52c401b8-5be7-4010-a452-1ddb25694ea4" /></td>
     <td><img width="300" alt="Mobile signing view" src="https://github.com/user-attachments/assets/90ff2a80-3f9e-4b89-9362-1058e0c714da" /></td>
   </tr>
   <tr>
