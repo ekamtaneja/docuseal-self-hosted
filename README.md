@@ -140,7 +140,7 @@ docker compose up -d
 
 Caddy automatically obtained and installed a **Let's Encrypt SSL certificate** — no manual cert configuration required. DocuSeal became accessible at `https://sign.astraacc.com` within minutes.
 
-<!-- 📸 SCREENSHOT: Browser address bar showing https://sign.astraacc.com with the padlock icon — confirms SSL is working. Quick but satisfying proof. -->
+<img width="236" height="34" alt="image" src="https://github.com/user-attachments/assets/bc9b47f1-1976-4d37-80d6-10fe16e445af" />
 
 ### 4. Transactional Email (Brevo)
 
@@ -186,7 +186,7 @@ swaks --to test@gmail.com \
 6. **DocuSeal stores the signed PDF** with a full audit trail (timestamps, IP, completion status)
 7. **Admin downloads the completed document** from the dashboard
 
-<!-- 📸 SCREENSHOT: Side-by-side of the document editor (with signature fields dragged onto a PDF) and the client-facing signing page on mobile. Shows both sides of the workflow. -->
+<img width="1759" height="983" alt="image" src="https://github.com/user-attachments/assets/52c401b8-5be7-4010-a452-1ddb25694ea4" /> <img width="1179" height="2157" alt="image" src="https://github.com/user-attachments/assets/90ff2a80-3f9e-4b89-9362-1058e0c714da" />
 
 <!-- 📸 SCREENSHOT: The signing invitation email in a client's inbox — shows the professional branded email coming from avi@astraacc.com with the signing link. -->
 
