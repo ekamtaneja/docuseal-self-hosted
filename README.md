@@ -186,9 +186,16 @@ swaks --to test@gmail.com \
 6. **DocuSeal stores the signed PDF** with a full audit trail (timestamps, IP, completion status)
 7. **Admin downloads the completed document** from the dashboard
 
-<img width="1759" height="983" alt="image" src="https://github.com/user-attachments/assets/52c401b8-5be7-4010-a452-1ddb25694ea4" /> 
-
-<img width="1179" height="2157" alt="image" src="https://github.com/user-attachments/assets/90ff2a80-3f9e-4b89-9362-1058e0c714da" />
+<table>
+  <tr>
+    <td><img width="500" alt="Document editor" src="https://github.com/user-attachments/assets/52c401b8-5be7-4010-a452-1ddb25694ea4" /></td>
+    <td><img width="300" alt="Mobile signing view" src="https://github.com/user-attachments/assets/90ff2a80-3f9e-4b89-9362-1058e0c714da" /></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Document editor with signature fields</em></td>
+    <td align="center"><em>Client signing on mobile</em></td>
+  </tr>
+</table>
 
 <!-- 📸 SCREENSHOT: The signing invitation email in a client's inbox — shows the professional branded email coming from avi@astraacc.com with the signing link. -->
 
