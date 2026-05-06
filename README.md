@@ -13,7 +13,14 @@ This project involved end-to-end deployment of [DocuSeal](https://www.docuseal.c
 
 **Cost:** ~$4/month (vs. $25–$50+/month for DocuSign or HelloSign)
 
-<img width="1759" height="984" alt="image" src="https://github.com/user-attachments/assets/001ca2be-d986-446b-85f3-e258b0652f99" />
+<table>
+  <tr>
+    <td><img width="1759" height="984" alt="DocuSeal dashboard" src="https://github.com/user-attachments/assets/001ca2be-d986-446b-85f3-e258b0652f99" /></td>
+  </tr>
+  <tr>
+    <td align="center"><em>DocuSeal admin dashboard showing sent documents and signing status</em></td>
+  </tr>
+</table>
 
 ---
 
@@ -140,7 +147,14 @@ docker compose up -d
 
 Caddy automatically obtained and installed a **Let's Encrypt SSL certificate** — no manual cert configuration required. DocuSeal became accessible at `https://sign.astraacc.com` within minutes.
 
-<img width="236" height="34" alt="image" src="https://github.com/user-attachments/assets/bc9b47f1-1976-4d37-80d6-10fe16e445af" />
+<table>
+  <tr>
+    <td><img width="236" height="34" alt="SSL padlock" src="https://github.com/user-attachments/assets/bc9b47f1-1976-4d37-80d6-10fe16e445af" /></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Browser confirming HTTPS with a valid Let's Encrypt certificate on sign.astraacc.com</em></td>
+  </tr>
+</table>
 
 ### 4. Transactional Email (Brevo)
 
